@@ -1,3 +1,27 @@
+
+<style>
+    .md\:flex {
+        display: flex;
+    }
+
+    .md\:w-1\/3 {
+        width: 33.33%;
+    }
+
+    .md\:w-2\/3 {
+        width: 66.67%;
+    }
+
+    .md\:p-8 {
+        padding: 2rem;
+    }
+
+    .md\:mt-6 {
+        margin-top: 1.5rem;
+    }
+</style>
+
+
 @extends('layouts.app')
 
 @section('content')
